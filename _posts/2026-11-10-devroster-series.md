@@ -36,3 +36,13 @@ DevRoster는 기획서 한 장을 명세서, 화면 목업, 승인된 개발 작
    테스트 약화 신호를 경고로, 읽지 못한 비밀값은 작업 중단으로, 보내기 직전 경계에서 한 번 더 가리기
 12. [확정 디자인을 고정하고 QA가 나란히 보게 하기](/posts/devroster-12-approved-designs-and-skills/)
    검토한 스킬 통합과 목록 한도, Figma·Stitch 확정 디자인의 digest 고정·역할 전달·인계 ZIP, QA 비교와 목업 격리
+13. [검증 명령을 OS 샌드박스에 넣기 — sandbox-exec와 bwrap](/posts/devroster-13-agent-sandbox/)
+   승인 스냅샷의 off·prefer·require 세 모드, macOS 프로필 규칙 순서를 실측으로 맞추기, bwrap 읽기 전용 마운트, 홈 쓰기와 프로세스·소켓 차단
+14. [로컬 AI CLI의 권한 경계 — 비밀 경로부터 프롬프트 인젝션까지](/posts/devroster-14-cli-security-boundaries/)
+   도구마다 다른 권한 문법을 한 비밀 목록에서 옮기기, Gemini 정책의 우선순위와 ReDoS, 신뢰하지 않는 저장소에서 Codex 빼기, 프롬프트 인젝션 회귀 측정
+15. [강제 종료에서 살아남기 — 크래시 주입과 무한 재시도 탈출](/posts/devroster-15-crash-recovery-and-retries/)
+   os._exit로 진짜 강제 종료를 흉내 낸 48개 시나리오, 재시작을 막던 갇힌 상태 다섯 개, PID 재사용, 재진입 예산과 429 쿨다운
+16. [세 OS CI와 싸운 기록 — inode, 열린 파일, 그리고 pyright](/posts/devroster-16-three-os-ci/)
+   8잡(quality 2 + portable 6) 구조, Linux inode 재사용과 열린 파일 교체, Windows 실패 31건 분류, 내리지 않은 커버리지 하한과 세 플랫폼 pyright
+17. [프롬프트 캐시 적중률과 실패를 말해 주는 화면](/posts/devroster-17-prompt-cache-and-failure-ux/)
+   접두사 캐시를 위해 context를 나눈 일과 /usage의 적중률 분모, 900초 대기를 채우는 실시간 로그 다섯 줄과 마스킹, 실패를 한국어 안내로 바꾼 것
